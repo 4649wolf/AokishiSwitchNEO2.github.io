@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>青騎士さんスイッチNEO2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1>青騎士さんスイッチNEO2</h1>
+
+  <div class="container">
+
+    <div class="top-bar">
+      <input type="text" id="textInput" readonly placeholder="俺に喋らせたいことはあるか？" />
+      <button id="clearBtn" class="utility">全削除</button>
+      <button id="speakBtn" class="speak">発声</button>
+    </div>
+
+    <div class="main-grid">
+      <section class="panel panel--kana" id="kanaPanel">
+        <h2 class="panel-title">かな</h2>
+        <div class="panel-body kana-body" id="kanaArea" aria-label="かなボタン"></div>
+      </section>
+
+      <section class="panel panel--template" id="templatePanel">
+        <h2 class="panel-title">テンプレ</h2>
+        <div class="panel-body template-body" id="templateArea" aria-label="テンプレボタン"></div>
+      </section>
+
+      <section class="panel play-wrapper" id="playPanel">
+        <h2 class="panel-title">おもちゃ置き場（画像をドラッグで移動）</h2>
+        <div id="playArea" class="play-area" aria-label="画像をドラッグして遊べます">
+          <img src="media/aokishi.png" class="toy" alt="aokishi" />
+          <img src="media/post.png" class="toy" alt="post" />
+          <img src="media/clear.png" class="toy" alt="clear" />
+        </div>
+        <p class="hint">※ 画像は枠の中だけを移動できます（はみ出し防止）。</p>
+      </section>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
